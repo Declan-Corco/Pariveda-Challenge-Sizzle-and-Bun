@@ -10,6 +10,9 @@ app.
 So to go about this, I created a 3D user interface that allows users to login with an actual account (all hosted on my
 own personal server), choose between 3 games to play, and use the discounts won from those games to buy from a menu.
 
+**Go to [Releases](https://github.com/Declan-Corco/Pariveda-Challenge-Sizzle-and-Bun/releases/latest) to download the
+full project.**
+
 ## Contents
 
 - [Programming Process](#programming-process)
