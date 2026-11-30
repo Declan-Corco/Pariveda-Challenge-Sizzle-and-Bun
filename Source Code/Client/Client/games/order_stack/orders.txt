@@ -1,0 +1,8 @@
+order#Hamburger#3.6#25#0#0#0#bottom_bun,patty,top_bun
+order#Cheeseburger#4.2#25#0.1#0#0.1#bottom_bun,patty,cheese,top_bun
+order#Burger with Toppings#4.8#30#0.15#0#0.2#bottom_bun,lettuce,tomato,patty,pickles,top_bun
+order#Double Cheeseburger#5.3#30#0.25#0.6#0.25#bottom_bun,patty,cheese,patty,cheese,pickles,top_bun
+order#Loaded Cheeseburger#5.8#35#0.3#0.8#0.35#bottom_bun,lettuce,tomato,patty,cheese,pickles,lettuce,top_bun
+order#Loaded Double Burger#6.3#35#0.35#1.1#0.4#bottom_bun,patty,cheese,tomato,patty,cheese,lettuce,pickles,top_bun
+order#Triple Cheeseburger#6.8#40#0.4#1.4#0.45#bottom_bun,patty,cheese,pickles,patty,cheese,tomato,lettuce,patty,cheese,top_bun
+order#Loaded Triple Burger#7.3#45#0.45#1.7#0.55#bottom_bun,lettuce,tomato,patty,cheese,pickles,patty,cheese,lettuce,tomato,patty,cheese,pickles,top_bun

@@ -1,0 +1,8 @@
+title#Your Discounts
+tagline#Pick one to use on this order
+messages#on
+layout#0.50#600#72#16#1
+button_size#32
+back#action#cart
+button#No Discount#action#remove_discount
+fill#discounts

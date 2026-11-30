@@ -1,0 +1,8 @@
+title#Your Cart
+tagline#Press the minus to take one off
+cart_list#on
+layout#0.46#440#84#22#1#0.80
+button_size#36
+back#order_menu
+button#Place Order#action#place_order
+button#Use a Discount#action#choose_discount

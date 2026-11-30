@@ -1,0 +1,6 @@
+title#Games
+tagline#Beat a game to win a discount on your order!
+back#action#leave_games
+game#Bun Blaster#bun_blaster#Blast the burger fleet out of the sky before it lands
+game#Order Stack#order_stack#Stack each burger straight and in order before time runs out
+game#Grill Master#grill_master#Flip and serve each patty right on time, and don't burn any

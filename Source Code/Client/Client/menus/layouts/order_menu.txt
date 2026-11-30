@@ -1,0 +1,7 @@
+title#Order
+tagline#Pick a category
+layout#0.45#500#110#28#3
+button_size#44
+back#main_menu
+cart_button#on
+fill#categories

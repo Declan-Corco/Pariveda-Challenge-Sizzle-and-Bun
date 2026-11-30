@@ -1,0 +1,7 @@
+title#{selected}
+tagline#Choose one
+layout#0.45#500#100#26#3
+button_size#40
+back#item_menu
+cart_button#on
+fill#options

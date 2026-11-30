@@ -1,0 +1,7 @@
+title#{selected}
+tagline#Scroll to see more
+layout#0.43#560#140#24#3
+button_size#32
+back#order_menu
+cart_button#on
+fill#items

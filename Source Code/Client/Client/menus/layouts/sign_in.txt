@@ -1,0 +1,11 @@
+title#Sign In
+tagline#Welcome back!
+fields#0.45#620#64#58#1
+field#email#Email
+field#password#Password#secret
+layout#0.69#440#72#16#2
+button#Sign In#action#sign_in
+button#Continue with Google#action#google_sign_in##Assets/Images/google_logo.png
+button#Forgot Password#menu#forgot_password
+button#Make an Account#menu#sign_up
+back#action#account

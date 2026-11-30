@@ -1,0 +1,19 @@
+# The EXEs go on the Releases page instead (GitHub won't take files over 100 MB)
+*.exe
+
+__pycache__/
+*.pyc
+
+# The account server isn't part of this repo
+Source Code/Server Backend/
+
+# Blender source files aren't part of the game
+Source Code/Client/Assets/Blender/
+
+# Rebuilt on demand
+Source Code/Client/Build/dist/
+Source Code/Client/Build/work/
+Source Code/Client/Assets/_generated/
+
+# No READMEs yet
+Source Code/Client/README.md

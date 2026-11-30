@@ -1,0 +1,12 @@
+title#Make an Account
+tagline#It only takes a minute
+fields#0.45#440#64#58#2
+field#first_name#First name
+field#last_name#Last name
+field#email#Email
+field#password#Password (8+ characters)#secret
+fill_fields#server
+layout#0.86#440#80#18#2
+button#Make Account#action#sign_up
+button#Continue with Google#action#google_sign_in##Assets/Images/google_logo.png
+back#action#account

@@ -1,0 +1,9 @@
+title#Account
+tagline#Sign in to save your orders and prizes
+messages#on
+layout#0.50#520#84#20#1
+button#Sign In#menu#sign_in
+button#Make an Account#menu#sign_up
+button#Sign in with Google#action#google_sign_in##Assets/Images/google_logo.png
+button#Play Offline#action#offline_sign_in
+back#main_menu

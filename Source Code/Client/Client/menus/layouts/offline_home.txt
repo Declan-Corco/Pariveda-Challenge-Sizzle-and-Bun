@@ -1,0 +1,5 @@
+title#Offline Mode
+tagline#Nothing is saved once you sign out
+layout#0.46#520#84#20#1
+button#Sign Out#action#sign_out
+back#main_menu

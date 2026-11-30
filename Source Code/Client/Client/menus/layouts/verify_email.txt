@@ -1,0 +1,8 @@
+title#Check Your Email
+tagline#Type in the 6 digit code we sent you
+fields#0.48#420#70#58#1
+field#code#Code
+layout#0.66#460#76#18#1
+button#Verify#action#verify_email
+button#Send a New Code#action#resend_code
+back#action#account

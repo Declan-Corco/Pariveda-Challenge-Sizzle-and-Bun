@@ -1,0 +1,29 @@
+level#First Bite#0.7#3.6#30#62
+row#BBBBBBBBB
+row#BBBBBBBBB
+row#BBBBBBBBB
+row#BBBBBBBBB
+level#Double Trouble#0.8#3.9#26#54
+row#DDDDDDDDD
+row#DDDDDDDDD
+row#BBBBBBBBB
+row#BBBBBBBBB
+row#BBBBBBBBB
+level#Feeling Spicy#0.9#4.2#22#47
+row#SSSSSSSSS
+row#DDDDDDDDD
+row#BBBBBBBBB
+row#BBBBBBBBB
+row#BBBBBBBBB
+level#Deluxe Delivery#1.0#4.5#19#41
+row#LLLLLLLLL
+row#SSSSSSSSS
+row#DDDDDDDDD
+row#DDDDDDDDD
+row#BBBBBBBBB
+level#The Monster Menu#1.1#5#16#35
+row#.M..M..M.
+row#LLLLLLLLL
+row#SSSSSSSSS
+row#DDDDDDDDD
+row#BBBBBBBBB

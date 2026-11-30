@@ -1,0 +1,5 @@
+title#Order Number {selected}
+tagline#Thanks! Your order is in
+receipt#on
+layout#0.88#460#76#18#1
+button#Back to the Menu#menu#main_menu

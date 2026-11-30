@@ -1,0 +1,3 @@
+level#Lunch Rush#12#170#230#250#125#0#patty,smash#3#Smash patties are smaller and cook fast, so keep an eye on them
+level#Afternoon Barbecue#15#135#190#230#112#0#patty,smash,thick#4#Thick patties take longer, so don't forget about them
+level#Dinner Rush#20#110#155#215#104#0.2#patty,smash,thick#5#Watch for flare-ups: they make a spot cook twice as fast
